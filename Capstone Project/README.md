@@ -1,3 +1,4 @@
+```
 capstone project - agro fintech/
 │
 ├── app/
@@ -13,3 +14,4 @@ capstone project - agro fintech/
 ├── prediction.py
 ├── requirements.txt (all packages)
 └── Dockerfile
+```
