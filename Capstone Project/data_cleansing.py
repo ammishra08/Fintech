@@ -101,7 +101,7 @@ df["Loan_Approval"] = conditions.map({True:"Approved",False:"Rejected"})
 print(df.shape)
 print(df.columns)
 
-df_sample = df.sample(n = 500000)
+df_sample = df.sample(n = 1000000)
 
 # save the updated data
 df_sample.to_csv("./data/agro_fintech.csv", index=False)
